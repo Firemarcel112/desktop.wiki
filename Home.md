@@ -1,1 +1,1 @@
-Welcome to the desktop wiki!
+Willkommen bei der Desktop Wiki!
