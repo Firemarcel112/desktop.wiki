@@ -6,9 +6,7 @@ Files die geändert werden müssen:
 
 [Hinzufügen der App in die Taskleiste]
 
-`<div onclick="o_number()" id="menu_app_number_" class="m_app_hover">`
-            `<a id="menu_number"><img  class="m_appimg" src="/../system/v1/standardbilder/apps/app_guessmynumber.png"><p id="m_t_c3" class="m_app_desc">Nummer erraten</p></a>`
-        `</div>`
+![app in Taskleiste hinzufügen](https://media.discordapp.net/attachments/880079844686327839/880079867734020146/unknown.png)
 
 Folgendes muss geändert werden: 
 
@@ -32,9 +30,7 @@ WICHTIG: 7 Apps in einer Leiste!
 
 [Hinzufügen der App auf den Desktop]
 
-`<div onclick="o_number()" id="app_number_" class="app_hover">`
-            `<a id="app_number"><img  class="m_appimg" src="/../system/v1/standardbilder/apps/app_guessmynumber.png"><p id="t_c3" class="m_app_desc">Nummer erraten</p></a>`
-        `</div>`
+![App hinzufügen Desktop](https://media.discordapp.net/attachments/880079844686327839/880080150790815764/unknown.png)
 
 Folgendes muss geändert werden: 
 
@@ -57,6 +53,13 @@ onclick function erstellen in
 
 /system/v1/_system/apps.js/
 
+![Onclick windowLocation](https://media.discordapp.net/attachments/880079844686327839/880080883477020755/unknown.png)
+
 theme support 
 
 /prio_system/theme_config/
+
+![Theme config bearbeiten](https://cdn.discordapp.com/attachments/880079844686327839/880080459332202606/unknown.png)
+
+
+
