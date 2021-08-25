@@ -2,7 +2,7 @@ Beim hinzufügen einer App ist folgendes zu beachten, dass alles problemlos funk
 
 Files die geändert werden müssen:
 
-**/system/v1/templates/taskbar.php **
+**/system/v1/templates/taskbar.php**
 
 [Hinzufügen der App in die Taskleiste]
 
