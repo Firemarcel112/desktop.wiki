@@ -1,5 +1,5 @@
 Willkommen bei der Desktop Wiki!
 
-Solltest du einmal hilfe brauchen, schreib mich gerne an:
+Solltest du einmal hilfe brauchen oder einen Bug gefunden haben, schreib mich gerne an oder erstelle ein Issue:
 
 Discord: Firemarcel112#0979
