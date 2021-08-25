@@ -6,6 +6,22 @@ Files die geändert werden müssen:
 
 [Hinzufügen der App in die Taskleiste]
 
+`<div onclick="o_number()" id="menu_app_number_" class="m_app_hover">`
+            `<a id="menu_number"><img  class="m_appimg" src="/../system/v1/standardbilder/apps/app_guessmynumber.png"><p id="m_t_c3" class="m_app_desc">Nummer erraten</p></a>`
+        `</div>`
+
+Folgendes muss geändert werden: 
+
+onclick zum öffnen der App 
+
+id mit Appnamen - WICHTIG: menu_app_AppName_
+
+a id mit Appnamen - WICHTIG: menu_app_AppName
+
+img mit Appnamen - wichtig app_Appname.png
+
+id m_t_c[letzte nummer +1]
+
 
 
 
