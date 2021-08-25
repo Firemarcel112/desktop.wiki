@@ -53,3 +53,10 @@ id t_c[letzte nummer +1]
 
 ***
 
+onclick function erstellen in
+
+/system/v1/_system/apps.js/
+
+theme support 
+
+/prio_system/theme_config/
